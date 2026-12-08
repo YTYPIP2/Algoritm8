@@ -1,4 +1,4 @@
-# Лабораторная работа №8
+<img width="345" height="138" alt="image" src="https://github.com/user-attachments/assets/50e52ca8-226f-44df-bcab-ed2e21e46c92" /># Лабораторная работа №8
 
 **Университет** — Северо-Кавказский федеральный университет  
 **Институт** — Институт информационных технологий и кибербезопасности  
@@ -37,7 +37,9 @@
 
 Запуск OnlineGDB с C++17 завершился с кодом 0. 
 
-![Скриншот запуска работы №8](output.jpg)
+<img width="345" height="138" alt="Vivod" src="https://github.com/user-attachments/assets/624adf58-c1b7-4f08-8c13-8b7c75efb652" />
+
+
 
 ## Замеры
 
